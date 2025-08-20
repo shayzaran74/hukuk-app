@@ -1,0 +1,51 @@
+/* src/components/Home.css */
+.home-container {
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+}
+
+.header {
+    background-color: #007bff;
+    color: white;
+    padding: 20px;
+    text-align: center;
+    position: relative; /* Butonun konumlandırılması için */
+}
+
+.logout-button {
+    position: absolute; /* Butonu header içinde konumlandırmak için */
+    right: 20px; /* Sağdan 20px */
+    top: 20px; /* Üstten 20px */
+    background-color: #dc3545; /* Kırmızı arka plan */
+    color: white; /* Beyaz yazı rengi */
+    border: none; /* Kenarlık yok */
+    border-radius: 5px; /* Yuvarlatılmış köşeler */
+    padding: 10px 15px; /* İç boşluk */
+    cursor: pointer; /* İmleç değişimi */
+}
+
+.logout-button:hover {
+    background-color: #c82333; /* Hover durumunda daha koyu kırmızı */
+}
+
+.content {
+    display: flex;
+    flex: 1;
+}
+
+.sidebar {
+    width: 250px;
+    background-color: #f8f9fa;
+    padding: 20px;
+    border-right: 1px solid #ccc;
+}
+
+.sidebar h2 {
+    margin-top: 0;
+}
+
+.main-content {
+    flex: 1;
+    padding: 20px;
+}
